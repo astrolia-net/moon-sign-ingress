@@ -10,4 +10,4 @@ Every moment the Moon enters a new zodiac sign between 2026-01-01 and 2028-12-31
 
 **Source of truth**: https://astrolia.net/calculator/moon-ingress-table (browsable table by month). This repository is a mirror and is updated when new years are added.
 
-**Cite**: Astrolia. Moon sign change times 2026-2028 (UTC). See `CITATION.cff`.
+**Cite**: Astrolia. Moon sign change times 2026-2028 (UTC). Zenodo. https://doi.org/10.5281/zenodo.24587920
