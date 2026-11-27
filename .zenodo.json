@@ -1,0 +1,12 @@
+{
+  "upload_type": "dataset",
+  "title": "Moon sign change times 2026-2028 (UTC)",
+  "creators": [{"name": "Astrolia"}],
+  "description": "<p>Every moment the Moon enters a new zodiac sign between 2026-01-01 and 2028-12-31: 481 rows, UTC to the minute. Files: CSV (columns utc, sign) and JSON (same rows plus licence metadata).</p><p>Positions computed from NASA JPL DE ephemerides (ephemeris data source only; NASA and JPL do not endorse astrology or this project). Source of truth: https://astrolia.net/calculator/moon-ingress-table</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["astrology", "ephemeris", "moon", "zodiac", "dataset", "csv"],
+  "related_identifiers": [
+    {"identifier": "https://astrolia.net/calculator/moon-ingress-table", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
