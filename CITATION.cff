@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Moon sign change times 2026-2028 (UTC)"
+type: dataset
+authors:
+  - name: "Astrolia"
+url: "https://astrolia.net/calculator/moon-ingress-table"
+license: CC-BY-4.0
+keywords:
+  - astrology
+  - ephemeris
+  - moon
+  - zodiac
+  - dataset
+  - csv
